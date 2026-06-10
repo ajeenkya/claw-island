@@ -4,6 +4,8 @@
 
 A macOS menu-bar voice overlay for OpenClaw with notch-style HUD, push-to-talk hotkey, local speech recognition fallback, and low-latency TTS.
 
+**Status:** experimental. Built when OpenClaw was the daily-driver agent stack (Feb 2026). Voice-overlay work has since moved to other projects; this repo stays public as a reference build for anyone wiring a Swift menu-bar app to a local agent gateway.
+
 Internal app/binary name remains `clawIsland`.
 
 ## Features
@@ -96,7 +98,7 @@ This creates a dedicated venv at `~/.openclaw/clawIsland/kokoro-venv`, installs 
 
 Config file: `~/.openclaw/clawIsland.json`
 
-**See [docs/CONFIG.md](docs/CONFIG.md) for comprehensive configuration guide.**
+**See [docs/CONFIG.md](docs/CONFIG.md) for the full configuration guide.**
 
 Example fields:
 
@@ -136,7 +138,7 @@ Bridge script (included in this repo): `desktop-actions/claw_bridge.py`
 ## Documentation
 
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Development setup, testing, and PR guidelines
-- **[docs/CONFIG.md](docs/CONFIG.md)** - Comprehensive configuration reference
+- **[docs/CONFIG.md](docs/CONFIG.md)** - Full configuration reference
 - **[docs/DEPENDENCIES.md](docs/DEPENDENCIES.md)** - Dependencies, versions, and requirements
 - **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)** - Common issues and solutions
 - **[SECURITY.md](SECURITY.md)** - Security policy
@@ -147,6 +149,14 @@ Bridge script (included in this repo): `desktop-actions/claw_bridge.py`
 
 Questions or want to contribute? Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Tech
+
+Swift 5.9, SwiftUI menu-bar app, Apple Speech Recognition, optional Whisper fallback, optional Kokoro-82M for local TTS. macOS 14+.
+
 ## License
 
 MIT
+
+---
+
+Built by [Ajeenkya Bhatalkar](https://ajeenkya.github.io).
